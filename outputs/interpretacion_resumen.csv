@@ -1,0 +1,2 @@
+﻿modelo_recomendado,motivo_principal,silhouette_base,dbi_base,estabilidad_silhouette_mean,estabilidad_silhouette_std,riesgo_principal
+DBSCAN,Mejor separación interna (Silhouette alto y DBI bajo),0.6614648618191993,0.5161027325902647,0.6703935454384847,0.0290062813702833,Alta proporción de ruido en DBSCAN

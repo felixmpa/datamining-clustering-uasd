@@ -1,0 +1,3 @@
+﻿modelo,hiperparametros,clusters,noise_points,silhouette,davies_bouldin
+DBSCAN,"eps=0.5, min_samples=15, n_components=20",21,899,0.6614648618191993,0.5161027325902647
+KMeans,"k=8, n_init=20, random_state=42",8,0,0.20589837352847473,1.698839366995203
